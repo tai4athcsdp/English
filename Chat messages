@@ -1,0 +1,55 @@
+Me:           It is cold on weekend in Ha Noi so I sleep almost time weekend.
+Correction:   It was cold over the weekend in Hanoi, so I slept almost the whole weekend.
+More Natural: It was really cold in Ha Noi this weekend, so I basically just hibernated
+
+Me:           I feel I very lazy
+Correction:   I feel very lazy.
+More Natural: I feel like I'm being so lazy.
+
+Me:           The weather seems like calmer now. I have a busy week ahead. I need to learn about the AI
+Correction:   The weather seems calmer now. I have a busy week ahead. I need to learn about AI.
+More Natural: The weather seems a bit milder today, though I have a pretty busy week ahead—I need to catch up on AI.
+
+Me:           I ussually use github copilot chat with claude sonet 5 to coding and use gemini to understanding the basics.
+Correction:   I usually use GitHub Copilot Chat with Claude Sonnet 5 for coding, and I use Gemini to understand the basics.
+More Natural: I usually use GitHub Copilot Chat with Claude Sonnet 5 for coding, and I turn to Gemini when I want to understand the basics.
+
+Me:           I am using C++ programing language
+Correction:   I am using the C++ programming language.
+More Natural: I'm working with C++ right now.
+
+Me:           I am building personal side project using C++ and Qt framework.
+Correction:   I am building a personal side project using C++ and the Qt framework.
+More Natural: I'm working on a personal side project using C++ and Qt.
+
+Me:           It's a desktop app, I have made it to interview
+Correction:   It's a desktop app that I'm making for job interviews.
+More Natural: It's a desktop app I'm building to showcase in job interviews.
+
+Me:           do you know any famous app built with qt framework
+Correction:   Do you know any famous apps built with the Qt framework?
+More Natural: Do you know of any famous apps built with Qt?
+
+Me:           My app is use for manage library
+Correction:   My app is used for managing a library.
+More Natural: It's a library management app.
+
+Me:           I like playing football and do football drill. Which job i need to join
+Correction:   I like playing football and doing football drills. What kind of job would be a good fit for me?
+More Natural: I love playing football and running drills. What kind of job would be a good fit for me?
+
+Me:           Hey, please recommend me jobs related to sport or football
+Correction:   Hey, please recommend some jobs related to sports or football to me.
+More Natural: Hey, could you recommend some jobs related to sports or football?
+
+Me:           I like to invesment too, could you recommend me any job to me. I want this is favorite job  beside my main job at company
+Correction:   I like investing too. Could you recommend a job to me? I want this to be a passion project alongside my main job at my company.
+More Natural: I'm also interested in investing. Could you recommend a fun side job I could do alongside my main corporate job?
+
+Me:           I like to invesment too, could you recommend me any job to me. I want this is favorite job  beside my main job at company
+Correction:   I like investing too. Could you recommend a job to me? I want this to be a passion project alongside my main job at my company.
+More Natural: I'm also interested in investing. Could you recommend a fun side job I could do alongside my main corporate job?
+
+Me:           I study based IT and don't based on finance, can i make those job
+Correction:   My background is in IT, not finance. Can I still do those jobs?
+More Natural: My background is in IT rather than finance—could I still do those kinds of jobs?
