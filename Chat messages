@@ -53,3 +53,88 @@ More Natural: I'm also interested in investing. Could you recommend a fun side j
 Me:           I study based IT and don't based on finance, can i make those job
 Correction:   My background is in IT, not finance. Can I still do those jobs?
 More Natural: My background is in IT rather than finance—could I still do those kinds of jobs?
+
+=====================================================22/12/2026=========================================================================================
+Me:           ok, let brainstorming about the topic: I am C++ developer and currently, I want to do a second job in my freetime. I want to do this job 
+              like a hobby, and maybe it can generate money for me. The job is like invester, I like to read economy paper and magazine, read about the
+              company, about the finance, personal finance...
+Correction:   
+More Natural: Okay, let's brainstorm about this topic: I'm a C++ developer, and right now, I want to pick up a side hustle in my free time. I'd like to treat 
+              it as a hobby that could maybe make me some extra money. I'm thinking about getting into investing, since I enjoy reading financial magazines and
+              learning about companies, finance, and personal finance.
+
+Me:           I think I can spend 1 hour a day for this hobby. I want to write blog about what I learned, read
+Correction:   
+More Natural: I think I can spend about an hour a day on this hobby. I'd love to start a blog about what I read and learn.
+
+Me:           first, can you give me some case study about successfull investor
+Correction:   
+More Natural: First, could you share a few case studies of successful investors?
+
+Me:           Could you show me the vn-index today?
+Correction:   Could you show me the VN-Index today?
+More Natural: What's the VN-Index at today?
+
+Me:           How about the VN-Index yesterday?
+Correction:   
+More Natural: How did the VN-Index do yesterday?
+
+Me:           Can you share me some advice from those successful invester
+Correction:   
+More Natural: Could you share some advice from those successful investors with me?
+
+Me:           I am have an ideal, make a simple app to view VN-Index, could you guide me
+Correction:   I am have" → I have; 
+              "an ideal" → an idea
+              "view VN-Index" → view the VN-Index
+More Natural: I have an idea: I want to build a simple app to track the VN-Index. Could you guide me on how to get started?
+
+Me:           I can use both C++/Qt and Python. Could you recommend me which programing language need i choose. I want build the app quickly and simple
+Correction:   "recommend me which..." → recommend which...
+              • "programing" → programming (needs a double m).
+              I want build the app quickly and simple" → I want to build the app quickly and simply
+More Natural: I know both C++/Qt and Python. Which programming language would you recommend I choose if I want to build the app quickly and keep it simple?
+
+Me:           ok, let's use Python, can you guide me the solution.
+Correction:   "ok," → Okay, 
+              "let's use Python, can you..." → let's use Python. Can you...
+              "guide me the solution" → guide me through the solution
+More Natural: Okay, let's use Python. Could you walk me through the solution?
+
+Me:           I have ran the pip command but I got error like the screenshot above. Could you help me fix it
+Correction:   "I have ran" → I have run
+              "got error" → got an error
+              "guide me the solution" → guide me through the solution
+More Natural: I ran the pip command, but I got the error shown in the screenshot above. Could you help me fix it?
+
+Me:           How to create app.py file in my window
+Correction:   "How to create..." → How do I create... or How can I create... 
+              "in my window" → on Windows or in Windows
+More Natural: "How do I create the app.py file on Windows?"
+
+Me:           It got error
+Correction:   "got error" → got an error
+More Natural: "It ran into an error." or "I got the same error again."
+
+Me:           that good now, thank you
+Correction:   "that" → That's
+              "that good now" → That's good now or That works now
+More Natural: "That works great now, thank you!" or "It's working properly now, thanks!"
+
+Me:           Okay, can you explain to me about VN-Index? What is it and so on
+Correction:   "explain to me about VN-Index" → explain the VN-Index to me
+              "VN-Index" → the VN-Index
+More Natural: "Okay, could you explain the VN-Index to me? What is it, and how does it work?"
+
+Me:           How i can run this app just only 1 click
+Correction:   "just only 1 click" → with just one click or with a single click
+More Natural: "How can I run this app with just one click?" 
+
+Me:           Thank you! That 's great now!
+Correction:   "That 's" → That's
+More Natural: "Thank you! That works great now!" or "Thanks! Everything's working smoothly now!"
+
+Me:           Tell me about the get method of requests library. How do you know the value to set to param of it
+Correction:   requests library -> the requests library
+              "set to param of it" → set for its params argument or pass into params 
+More Natural: "Tell me about the get method in the requests library. How do you know what values to pass into its params?" 
