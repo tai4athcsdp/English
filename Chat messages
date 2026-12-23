@@ -138,3 +138,8 @@ Me:           Tell me about the get method of requests library. How do you know 
 Correction:   requests library -> the requests library
               "set to param of it" → set for its params argument or pass into params 
 More Natural: "Tell me about the get method in the requests library. How do you know what values to pass into its params?" 
+
+Me:           Could you recommend me some recent Python book for network programming best
+Correction:   recommend me -> recommend some books to me
+              
+More Natural: Could you recommend some of the best recent Python books for network programming?
